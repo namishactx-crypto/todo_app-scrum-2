@@ -1,0 +1,1 @@
+{"name":"app","version":"1.0.0","scripts":{"test":"jest --testEnvironment jsdom --forceExit"},"devDependencies":{"jest":"^26.6.3","jest-environment-jsdom":"^26.6.3"}}
